@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"aiplayer","version":"0.1.0","name":"AI Player","environment":"*",
+ "entrypoints":{"main":["ai.bot.AiMod"]},"mixins":["aiplayer.mixins.json"],
+ "depends":{"minecraft":"~1.21.1","fabric-api":"*","java":">=21"}}

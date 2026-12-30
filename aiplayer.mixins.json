@@ -1,0 +1,1 @@
+{"required":true,"package":"ai.bot.mixin","compatibilityLevel":"JAVA_21","mixins":["ConnectionAccessor"],"injectors":{"defaultRequire":1}}
